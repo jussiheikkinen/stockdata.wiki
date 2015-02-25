@@ -8,7 +8,7 @@ Hahmotelma löytyy allaolevasta linkistä<br>
 <br>
 
 3. ### Käyttötapaus kaavio (Use Cases)
-![http://88.114.143.213/stocks/Kuvat/usecase.jpg](usecase)
+![usecase](http://88.114.143.213/stocks/Kuvat/usecase.jpg)
 4. ### Käsitemallit UML
 
 5. ### Luokkamallit UML
