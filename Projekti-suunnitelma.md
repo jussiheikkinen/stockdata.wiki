@@ -19,6 +19,17 @@ Hahmotelma löytyy allaolevasta linkistä<br>
 6. ### Sekvenssikaavio olioiden vuorovaikutuksesta
 
 7. ### Työnjako, vastuut, tuntimäärät
+Toteutan harjoitustyön itse eli koodaan sovelluksen, suunnittelen ja toteutan tietokannan, sekä suunnittelen ja teen suunnitelmat.<br>
+**** Suunnittelu<br>
+~Ohjelmistosuunnittelun opiskelu PHP & SQL teoriasta käytäntöön(Kauko Kolehmainen. 2006. s.319-) ~5h
+~Ohjelmiston suunnittelu ja kaavioiden luonti ~6h<br>
+<br>
+**** Tietokanta<br>
+~Omatoiminen opiskelu SQL Toolkit (Tommi Lahtonen. 2002) ~2h
+~Testikannan sunnittelu luominen ja testaus sekä php implementaatio ~8h
+~
+<br>
+**** Ohjelmointi<br>
 
 8. ### E&R -kaavio tietokannasta
 
