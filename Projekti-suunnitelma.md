@@ -25,8 +25,8 @@ Toteutan harjoitustyön itse eli koodaan sovelluksen, suunnittelen ja toteutan t
 ~Ohjelmiston suunnittelu ja kaavioiden luonti ~6h<br>
 <br>
 **** Tietokanta<br>
-~Omatoiminen opiskelu SQL Toolkit (Tommi Lahtonen. 2002) ~2h
-~Testikannan sunnittelu luominen ja testaus sekä php implementaatio ~8h
+~Omatoiminen opiskelu SQL Toolkit (Tommi Lahtonen. 2002) ~2h<br>
+~Testikannan sunnittelu luominen ja testaus sekä php implementaatio ~8h<br>
 ~
 <br>
 **** Ohjelmointi<br>
