@@ -8,7 +8,7 @@ Hahmotelma löytyy allaolevasta linkistä<br>
 <br>
 
 3. ### Käyttötapaus kaavio (Use Cases)
-![usecase](http://88.114.143.213/stocks/Kuvat/usecase.jpg)
+![usecase](http://88.114.143.213/stocks/Kuvat/usecase.png)
 4. ### Käsitemallit UML
 
 5. ### Luokkamallit UML
@@ -20,3 +20,4 @@ Hahmotelma löytyy allaolevasta linkistä<br>
 8. ### E&R -kaavio tietokannasta
 
 9. ### Kokonaisarkkitehtuurin kuvaus vapaamuotoisesti  (esim. tasomalli, package diagram tai deployment diagram UML:ssä)
+-
