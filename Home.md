@@ -1,2 +1,2 @@
-Welcome to the stockdata wiki!
-[Projektisuunnitelma](Projekti suunnitelma) 
+Welcome to the stockdata wiki!<br>
+### [Projektisuunnitelma](Projekti suunnitelma) 
