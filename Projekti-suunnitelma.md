@@ -20,4 +20,3 @@ Hahmotelma löytyy allaolevasta linkistä<br>
 8. ### E&R -kaavio tietokannasta
 
 9. ### Kokonaisarkkitehtuurin kuvaus vapaamuotoisesti  (esim. tasomalli, package diagram tai deployment diagram UML:ssä)
--
