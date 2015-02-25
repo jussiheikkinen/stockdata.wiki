@@ -29,7 +29,7 @@ Toteutan harjoitustyön itse eli koodaan sovelluksen, suunnittelen ja toteutan t
 ~Testikannan sunnittelu luominen ja testaus sekä php implementaatio ~8h<br>
 ~
 <br>
-**** Ohjelmointi<br>
+****Ohjelmointi<br>
 ~koodaus tähän mennessä -25.2.2015   ~40h
 <br>
 8. ### E&R -kaavio tietokannasta
