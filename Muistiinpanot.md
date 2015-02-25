@@ -1,3 +1,4 @@
+### Dokumentointi
  Minimidokumentaation muodostavat:
 • projektisuunnitelma
 • määrittely(dokumentti, -raportti)
@@ -8,6 +9,8 @@ kokokonaisuudet)
 • oliokeskeisyys tänä päivänä yksi tietotekniikan
 tärkeimmästä trendeistä
 
+
+### Olio
  Olio-paradigmaan kuuluu:
 • Modulaarisuus, modularity. Ohjelma voidaan rakentaa itsenäisistä
 moduuleista, jotka voivat sisältää useita luokkia.
@@ -16,3 +19,8 @@ moduuleista, jotka voivat sisältää useita luokkia.
 • periytyminen, inheritance. Luokka saa luokan yliluokkiin liitetyt piirteet ilman erillistä määrittelyä. 
 
 
+### Kaaviot
+• Käyttötapauskaaviot: järjestelmän toiminnallisuus - käyttäjäroolin ja järjestelmän vuorovaikutus
+• Luokkakaaviot: järjestelmän staattinen rakenne
+• Oliokaaviot: järjestelmän staattinen rakenne ajon aikana
+• Sekvenssikaaviot: järjestelmän toiminnallisuuden kuvaaminen ajan suhteen olioiden yhteistyöllä
