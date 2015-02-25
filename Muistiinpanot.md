@@ -29,3 +29,11 @@ moduuleista, jotka voivat sisältää useita luokkia.<br>
 • Toimintokaaviot: toiminnallisuuden kuvaamisen apuna eri tasoilla<br>
 • Komponenttikaaviot: toiminnallisten osakokonaisuuksien sijoittuminen eri komponentteihin -- alijärjestelmiin, moduuleihin, arkkitehtuurin eri tasoille ja uudelleenkäytettäviin komponentteihin - ja komponenttien väliset yhteydet<br>
 • Sijoittelukaaviot: komponenttien ja muiden järjestelmän osien (esim. tietokannat ja middlewarepalvelimet) <br>sijoittuminen eri laitteistoille<br>
+
+### Käsitemalli
+ Luokkien tunnistaminen<br>
+• Tunnista ja kuvaa lyhyesti järjestelmän kannalta<br>
+olennaiset luokat (class) ja niiden vastuut<br>
+(responsibilities)<br>
+• Tunnista luokkien olennaiset attribuutit (attributes) ja<br>
+luokkien väliset asiayhteydet (associations)<br>
