@@ -4,11 +4,11 @@ Tarvitaan tuote jolla voi pitää kirjaa omista arvo omistuksista. Tuote ei ole 
 
 2. ### Hahmotelma (mock)
 Hahmotelma löytyy allaolevasta linkistä<br>
-[Mockup](http://192.168.10.53/stocks/Kuvat/Mockup.pdf)
+[Mockup](http://88.114.143.213stocks/Kuvat/Mockup.pdf)
 <br>
 
 3. ### Käyttötapaus kaavio (Use Cases)
-![http://192.168.10.53/stocks/Kuvat/usecase.png](usecase)
+![http://88.114.143.213/stocks/Kuvat/usecase.png](usecase)
 4. ### Käsitemallit UML
 
 5. ### Luokkamallit UML
