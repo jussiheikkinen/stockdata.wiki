@@ -27,5 +27,5 @@ moduuleista, jotka voivat sisältää useita luokkia.<br>
 • Yhteistyökaaviot: järjestelmän olioiden välinen vuorovaikutus<br>
 • Tilakarttakaaviot: yhden olion käyttäytyminen oman elinkaarensa aikana<br>
 • Toimintokaaviot: toiminnallisuuden kuvaamisen apuna eri tasoilla<br>
-• Komponenttikaaviot: toiminnallisten osakokonaisuuksien sijoittuminen eri komponentteihin -- alijärjestelmiin, <br>moduuleihin, arkkitehtuurin eri tasoille ja uudelleenkäytettäviin komponentteihin - ja komponenttien väliset <br>yhteydet
+• Komponenttikaaviot: toiminnallisten osakokonaisuuksien sijoittuminen eri komponentteihin -- alijärjestelmiin, moduuleihin, arkkitehtuurin eri tasoille ja uudelleenkäytettäviin komponentteihin - ja komponenttien väliset yhteydet<br>
 • Sijoittelukaaviot: komponenttien ja muiden järjestelmän osien (esim. tietokannat ja middlewarepalvelimet) <br>sijoittuminen eri laitteistoille<br>
