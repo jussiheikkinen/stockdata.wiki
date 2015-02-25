@@ -14,6 +14,7 @@ Hahmotelma löytyy allaolevasta linkistä<br>
 ![](http://88.114.143.213/stocks/Kuvat/k%C3%A4sitemalli.png)
 
 5. ### Luokkamallit UML
+![](![](http://88.114.143.213/stocks/Kuvat/k%C3%A4sitemalli.png))
 
 6. ### Sekvenssikaavio olioiden vuorovaikutuksesta
 
