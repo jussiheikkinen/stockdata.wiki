@@ -10,7 +10,7 @@ Hahmotelma löytyy allaolevasta linkistä<br>
 3. ### Käyttötapaus kaavio (Use Cases)
 ![usecase](http://88.114.143.213/stocks/Kuvat/usecase.png)
 4. ### Käsitemallit UML
-
+![](http://88.114.143.213/stocks/Kuvat/k%C3%A4sitemalli.png)
 5. ### Luokkamallit UML
 
 6. ### Sekvenssikaavio olioiden vuorovaikutuksesta
