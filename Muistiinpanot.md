@@ -24,3 +24,8 @@ moduuleista, jotka voivat sisältää useita luokkia.
 • Luokkakaaviot: järjestelmän staattinen rakenne
 • Oliokaaviot: järjestelmän staattinen rakenne ajon aikana
 • Sekvenssikaaviot: järjestelmän toiminnallisuuden kuvaaminen ajan suhteen olioiden yhteistyöllä
+• Yhteistyökaaviot: järjestelmän olioiden välinen vuorovaikutus
+• Tilakarttakaaviot: yhden olion käyttäytyminen oman elinkaarensa aikana
+• Toimintokaaviot: toiminnallisuuden kuvaamisen apuna eri tasoilla
+• Komponenttikaaviot: toiminnallisten osakokonaisuuksien sijoittuminen eri komponentteihin -- alijärjestelmiin, moduuleihin, arkkitehtuurin eri tasoille ja uudelleenkäytettäviin komponentteihin - ja komponenttien väliset yhteydet
+• Sijoittelukaaviot: komponenttien ja muiden järjestelmän osien (esim. tietokannat ja middlewarepalvelimet) sijoittuminen eri laitteistoille
