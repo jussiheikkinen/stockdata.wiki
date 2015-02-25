@@ -1,0 +1,1 @@
+![logo](http://88.114.143.213/stocks/Kuvat/bull.png)
