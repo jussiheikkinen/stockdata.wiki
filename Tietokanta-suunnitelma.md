@@ -1,16 +1,17 @@
 ###Käsiteanalyysi
 ****Käyttäjä<br>
--KäyttäjäNimi     VARCHAR(64) not null<br>
+-KäyttäjäNimi      VARCHAR(64) not null<br>
 -KäyttäjäSukunimi  VARCHAR(64) not null<br>
 -KäyttäjäTunnus    VARCHAR(64) PK,unique<br>
 -KäyttäjäSalasana  VARCHAR(256) not null(hash)<br>
 <br><br>
 ****Salkku<br>
--SalkkuID PK, AI<br>
--SalkkuNimi VARCHAR(64)<br>
+-SalkkuID         PK, AI<br>
+-SalkkuNimi       VARCHAR(64)<br>
 -SalkkuArvopaperi VARCHAR(64)<br>
--SalkkuArvopaperilkm int<br>
--SalkkuTuotto DOUBLE<br>
--SalkkuArvo DOUBLE<br>
+-SalkkuArvopaperilkm INT<br>
+-SalkkuTuotto     DOUBLE<br>
+-SalkkuArvo       DOUBLE<br>
 <br><br>
+
 ###Normalisointi
