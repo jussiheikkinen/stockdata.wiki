@@ -19,3 +19,9 @@ Raportti(käyttäjästä) käyttäjän salkun sisällöstä, tapahtumista, kehit
 <br>
 ### 4. Muut ominaisuudet
 Suorituskyky: Tietokannan pitää olla kylliksi tehokas, jotta sitä voisi ajatella käyttävänsä usein, eli hakujen täytyy kestää alle 1 sekuntia.
+<br><br>
+Tietoturvasta on huolehdittu tekemällä käyttäjien salasanoista tiivisteet, sekä estämällä SQL-injektiot.
+<br><br>
+Tietokannan käytettävyys ja ylläpidettävyys täytyy toimia loogisesti ja johdonmukaisesti.
+<br><br>
+Tietokanta olisi hyvä olla siirrettävissä.(selvitetään)
