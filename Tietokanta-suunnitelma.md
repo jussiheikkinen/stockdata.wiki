@@ -15,12 +15,11 @@
 <br>
 *Osake<br>
 -OsakeNimi PK, UN<br>
--OsakeHinta DOUBLE<br>
 <br>
 *Tapahtuma<br>
 -TapahtumaID PK, AI<br>
 -TapahtumaAika DATE<br>
-//_TapahtumaHinta DOUBLE(hinta/osake)<br>_
+-TapahtumaHinta DOUBLE(hinta/osake)<br>_
 -TapahtumaLkm INT<br>
 <br>
 *Välittäjä<br>
