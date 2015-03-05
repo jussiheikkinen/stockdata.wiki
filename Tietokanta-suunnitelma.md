@@ -5,6 +5,7 @@
 -KäyttäjäTunnus    VARCHAR(64) PK,unique<br>
 -KäyttäjäSalasana  VARCHAR(256) not null(hash)<br>
 <br><br>
+
 ****Salkku<br>
 -SalkkuID         PK, AI<br>
 -SalkkuNimi       VARCHAR(64)<br>
@@ -13,6 +14,6 @@
 -SalkkuTuotto     DOUBLE<br>
 -SalkkuArvo       DOUBLE<br>
 <br><br>
-****
+
 
 ###Normalisointi
