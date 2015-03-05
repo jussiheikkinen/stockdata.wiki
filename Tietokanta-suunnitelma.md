@@ -1,5 +1,5 @@
 ###Käsiteanalyysi
-****Käyttäjä<br>
+*Käyttäjä<br>
 -KäyttäjäNimi      VARCHAR(64) not null<br>
 -KäyttäjäSukunimi  VARCHAR(64) not null<br>
 -KäyttäjäTunnus    VARCHAR(64) PK,unique<br>
