@@ -1,11 +1,11 @@
 ###Käsiteanalyysi
-****Käyttäjä<br>
+*Käyttäjä<br>
 -KäyttäjäNimi      VARCHAR(64) not null<br>
 -KäyttäjäSukunimi  VARCHAR(64) not null<br>
--KäyttäjäTunnus    VARCHAR(64) PK,unique<br>
+-KäyttäjäTunnus    VARCHAR(64) PK, UN<br>
 -KäyttäjäSalasana  VARCHAR(256) not null(hash)<br>
 <br>
-****Salkku<br>
+*Salkku<br>
 -SalkkuID         PK, AI<br>
 -SalkkuNimi       VARCHAR(64)<br>
 -SalkkuArvopaperi VARCHAR(64)<br>
@@ -13,10 +13,13 @@
 -SalkkuTuotto     DOUBLE<br>
 -SalkkuArvo       DOUBLE<br>
 <br>
-****Osake
--Osake
--Osake
--Osake
-
-
+*Osake<br>
+-OsakeNimi PK, UN<br>
+<br>
+*Tapahtuma<br>
+-TapahtumaID PK, AI<br>
+-TapahtumaAika DATE<br>
+-TapahtumaNimi INT(Osake OsakeNimi)<br>
+-TapahtumaHinta DOUBLE(hinta/osake)<br>
+-TapahtumaLkm INT<br>
 ###Normalisointi
