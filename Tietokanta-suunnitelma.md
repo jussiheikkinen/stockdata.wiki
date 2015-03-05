@@ -22,4 +22,10 @@
 -TapahtumaNimi INT(Osake OsakeNimi)<br>
 -TapahtumaHinta DOUBLE(hinta/osake)<br>
 -TapahtumaLkm INT<br>
+<br>
+*Välittäjä
+-VälittäjäID PK, AI
+-VälittäjäOma VARCHAR(64)
+-VälittäjäVieras VARCHAR(64)
+
 ###Normalisointi
