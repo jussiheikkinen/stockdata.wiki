@@ -27,5 +27,5 @@
 -VälittäjäID PK, AI<br>
 -VälittäjäOma VARCHAR(64)<br>
 -VälittäjäVieras VARCHAR(64)<br>
-[EntityRelationship](https://drive.google.com/file/d/0B533S09RKmW0SEp5eG1KWmoxYms/view?usp=sharing)
+[Entity Relationship- Diagram](https://drive.google.com/file/d/0B533S09RKmW0SEp5eG1KWmoxYms/view?usp=sharing)
 ###Normalisointi
