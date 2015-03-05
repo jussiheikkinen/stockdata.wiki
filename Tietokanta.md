@@ -1,6 +1,6 @@
-”Kaupankäynti”-tietokanta
-Työryhmä: Jussi Heikkinen
-5.3.2015
+###”Kaupankäynti”-tietokanta<br>
+Työryhmä: Jussi Heikkinen<br>
+5.3.2015<br>
 
 ### 1. Johdanto
 Tietokanta tehdään tietokannat: IIZO3050 opintojakson harjoitustyötä, sekä palvelinohjelmointi: IIM50300 harjoitustyötä varten. Tietokantaan on tarkoitus varastoida tietoa käyttäjistä, salkuista, osakkeista, sekä kaupankäynnistä. Tietoa pitää voida myös hallita. Tietokannasta voidaan tulostaa raportteja käyttäjistä, salkuista, sekä tapahtumista. 
