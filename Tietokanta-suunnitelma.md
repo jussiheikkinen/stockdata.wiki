@@ -23,9 +23,9 @@
 -TapahtumaHinta DOUBLE(hinta/osake)<br>
 -TapahtumaLkm INT<br>
 <br>
-*Välittäjä
--VälittäjäID PK, AI
--VälittäjäOma VARCHAR(64)
--VälittäjäVieras VARCHAR(64)
+*Välittäjä<br>
+-VälittäjäID PK, AI<br>
+-VälittäjäOma VARCHAR(64)<br>
+-VälittäjäVieras VARCHAR(64)<br>
 
 ###Normalisointi
