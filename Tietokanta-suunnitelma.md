@@ -12,7 +12,7 @@
 -SalkkuArvopaperilkm INT<br>
 -SalkkuTuotto     DOUBLE<br>
 -SalkkuArvo       DOUBLE<br>
-<br><br>
+<br>
 
 
 ###Normalisointi
