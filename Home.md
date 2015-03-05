@@ -1,5 +1,5 @@
 Welcome to the stockdata wiki!<br>
 ### [Projektisuunnitelma](Projekti suunnitelma)
-### [Tietokanta suunnitelma](Tietokanta suunnitelma)
-### [Tietokannan vaatimusmäärittely](Tietokanta)  
+### [Tietokannan vaatimusmäärittely](Tietokanta)
+### [Tietokanta suunnitelma](Tietokanta suunnitelma)  
 ### [Muistiinpanot](Muistiinpanot)  
