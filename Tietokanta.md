@@ -10,13 +10,13 @@ Tietokanta sekä sovellus sijoitetaan omalle kotipalvelimelleni(koulun palvelin 
 <br>
 ### 3. Toiminnot
 Pakollisia toimintoja ovat:
-<br>
-Käyttäjien(nimi, sukunimi, käyttäjätunnus, salasana) ylläpito. 
-<br>
-Salkkujen(osakkeet) ylläpito.
-<br>
-Raportti(käyttäjästä) käyttäjän salkun sisällöstä, tapahtumista, kehityksestä voidaan tulostaa
-<br>
+
+* Käyttäjien(nimi, sukunimi, käyttäjätunnus, salasana) ylläpito. 
+
+* Salkkujen(osakkeet) ylläpito.
+
+* Raportti(käyttäjästä) käyttäjän salkun sisällöstä, tapahtumista, kehityksestä voidaan tulostaa
+
 ### 4. Muut ominaisuudet
 * Suorituskyky: Tietokannan pitää olla kylliksi tehokas, jotta sitä voisi ajatella käyttävänsä usein, eli hakujen täytyy kestää alle 1 sekuntia.
 
