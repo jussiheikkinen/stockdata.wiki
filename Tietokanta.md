@@ -1,5 +1,3 @@
-###Stockdata
-<br>
 ”Kaupankäynti”-tietokanta
 Työryhmä: Jussi Heikkinen
 5.3.2015
