@@ -13,5 +13,6 @@
 -SalkkuTuotto     DOUBLE<br>
 -SalkkuArvo       DOUBLE<br>
 <br><br>
+****
 
 ###Normalisointi
