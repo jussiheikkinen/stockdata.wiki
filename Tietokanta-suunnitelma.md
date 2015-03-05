@@ -19,7 +19,7 @@
 *Tapahtuma<br>
 -TapahtumaID PK, AI<br>
 -TapahtumaAika DATE<br>
--TapahtumaHinta DOUBLE(hinta/osake)<br>_
+-TapahtumaHinta DOUBLE(hinta/osake)<br>
 -TapahtumaLkm INT<br>
 <br>
 *Välittäjä<br>
