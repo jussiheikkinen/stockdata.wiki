@@ -1,25 +1,29 @@
 ###Käsiteanalyysi
 *Käyttäjä<br>
+-KäyttäjäId        PK, AI<br>
 -KäyttäjäNimi      VARCHAR(64) not null<br>
 -KäyttäjäSukunimi  VARCHAR(64) not null<br>
--KäyttäjäTunnus    VARCHAR(64) PK, UN<br>
+-KäyttäjäTunnus    VARCHAR(64) UN<br>
 -KäyttäjäSalasana  VARCHAR(256) not null(hash)<br>
 <br>
 *Salkku<br>
--SalkkuID         PK, AI<br>
+-SalkkuId         PK, AI<br>
 -SalkkuNimi       VARCHAR(64)<br>
--SalkkuArvopaperi VARCHAR(64)<br>
+-SalkkuArvopaperi INT<br>
 -SalkkuArvopaperilkm INT<br>
 -SalkkuTuotto     DOUBLE<br>
 -SalkkuArvo       DOUBLE<br>
 <br>
 *Osake<br>
--OsakeNimi PK, UN<br>
+-OsakeId PK, Ai<br>
+-OsakeNimi VARCHAR(64)<br>
+-OsakeLkm INT<br>
+-OsakeHinta DOUBLE<br>
 <br>
 *Tapahtuma<br>
 -TapahtumaID PK, AI<br>
 -TapahtumaAika DATE, current_date<br>
--TapahtumaHinta DOUBLE(hinta/osake)<br>
+-TapahtumaOsake INT(hinta/osake)<br>
 -TapahtumaLkm INT<br>
 <br>
 *Välittäjä<br>
