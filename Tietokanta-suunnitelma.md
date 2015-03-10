@@ -18,7 +18,7 @@
 <br>
 *Tapahtuma<br>
 -TapahtumaID PK, AI<br>
--TapahtumaAika DATE<br>
+-TapahtumaAika DATE, current_date<br>
 -TapahtumaHinta DOUBLE(hinta/osake)<br>
 -TapahtumaLkm INT<br>
 <br>
