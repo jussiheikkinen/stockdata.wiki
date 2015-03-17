@@ -12,7 +12,7 @@
 -SalkkuKayttaja   INT, FK<br>
 <br>
 *Osake<br>
--OsakeId INT, PK, Ai<br>
+-OsakeId INT, PK, AI<br>
 -OsakeNimi VARCHAR(45)<br>
 -OsakeTiedot INT, FK<br>
 <br>
