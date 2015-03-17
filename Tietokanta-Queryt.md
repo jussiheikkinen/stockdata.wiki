@@ -97,3 +97,16 @@ ENGINE = InnoDB;
 SET SQL_MODE=@OLD_SQL_MODE;
 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS;
 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
+
+### Salkkuraportti
+SELECT Tapahtuma.TapahtumaAika,Tapahtuma.TapahtumaLkm,Tapahtuma.TapahtumaHinta,Osake.OsakeNimi,Tiedot.TiedotValuutta 
+FROM Tapahtuma INNER JOIN Osake ON Tapahtuma.TapahtumaOsake = Osake.OsakeID 
+INNER JOIN Tiedot ON Osake.OsakeTiedot = Tiedot.TiedotId 
+INNER JOIN Salkku ON Salkku.SalkkuId = TapahtumaSalkku
+INNER JOIN Kayttaja On KayttajaId = SalkkuKayttaja WHERE KayttajaNimi = 'kayttaja';
+
+###Salkun tuotto (ei vielä ihan oikein)
+SELECT (Tapahtuma.TapahtumaLkm * Tapahtuma.TapahtumaHinta) AS Arvo, Osake.OsakeNimi FROM Tapahtuma INNER JOIN Osake ON Tapahtuma.TapahtumaOsake = Osake.OsakeID
+INNER JOIN Tiedot ON Osake.OsakeTiedot = Tiedot.TiedotId
+INNER JOIN Salkku ON Salkku.SalkkuId = TapahtumaSalkku
+INNER JOIN Kayttaja On KayttajaId = SalkkuKayttaja WHERE KayttajaNimi = ?;
