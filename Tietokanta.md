@@ -13,7 +13,7 @@ Pakollisia toimintoja ovat:
 
 * Käyttäjien(nimi, sukunimi, käyttäjätunnus, salasana) ylläpito. 
 
-* Salkkujen(osakkeet) ylläpito.
+* Salkkujen, tapahtumien lisäys ja ylläpito.
 
 * Raportti(käyttäjästä) käyttäjän salkun sisällöstä, tapahtumista, kehityksestä voidaan tulostaa
 
@@ -24,4 +24,4 @@ Pakollisia toimintoja ovat:
 
 * Tietokannan käytettävyys ja ylläpidettävyys täytyy toimia loogisesti ja johdonmukaisesti.
 
-* Tietokanta olisi hyvä olla siirrettävissä.(selvitetään)
+* Tietokannasta voidaan ottaa varmuuskopio ja siirtää se toiseen tietokantaan.
