@@ -98,6 +98,19 @@ SET SQL_MODE=@OLD_SQL_MODE;
 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS;
 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
 
+### Tietojen lisääminen
+
+INSERT INTO Kayttaja (KayttajaTunnus, KayttajaNimi, KayttajaSukunimi, KayttajaSalasana) VALUES(Jussi, Jussi, Heikkinen, salasana), (Putini, Vladimir, Putin, salasana);
+
+INSERT INTO Salkku (SalkkuNimi, SalkkuKayttaja) VALUES (Oletus, 1), (Oletus, 2);
+ 
+INSERT INTO Tiedot (TiedotValuutta, TiedotMarkkina) VALUES (USD, NASDAQ), (EUR, OMXH);
+
+INSERT INTO Osake (OsakeNimi, OsakeTiedot) VALUES (HPQ, 1), (AAPL, 1);
+
+INSERT INTO Tapahtuma (TapahtumaLkm, TapahtumaHinta, TapahtumaSalkku, TapahtumaOsake) VALUES();
+
+
 ### Salkkuraportti
 SELECT Tapahtuma.TapahtumaAika,Tapahtuma.TapahtumaLkm,Tapahtuma.TapahtumaHinta,Osake.OsakeNimi,Tiedot.TiedotValuutta 
 FROM Tapahtuma INNER JOIN Osake ON Tapahtuma.TapahtumaOsake = Osake.OsakeID 
