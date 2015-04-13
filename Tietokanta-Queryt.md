@@ -100,13 +100,13 @@ SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
 
 ### Tietojen lisääminen
 
-INSERT INTO Kayttaja (KayttajaTunnus, KayttajaNimi, KayttajaSukunimi, KayttajaSalasana) VALUES(Jussi, Jussi, Heikkinen, salasana), (Putini, Vladimir, Putin, salasana);
+INSERT INTO Kayttaja (KayttajaTunnus, KayttajaNimi, KayttajaSukunimi, KayttajaSalasana) VALUES('Jussi', 'Jussi', 'Heikkinen', 'salasana'), ('Putini', 'Vladimir', 'Putin', 'salasana');
 
-INSERT INTO Salkku (SalkkuNimi, SalkkuKayttaja) VALUES (Oletus, 1), (Oletus, 2);
+INSERT INTO Salkku (SalkkuNimi, SalkkuKayttaja) VALUES ('Oletus', 1), ('Oletus', 2);
  
-INSERT INTO Tiedot (TiedotValuutta, TiedotMarkkina) VALUES (USD, NASDAQ), (EUR, OMXH);
+INSERT INTO Tiedot (TiedotValuutta, TiedotMarkkina) VALUES ('USD', 'NASDAQ'), ('EUR', 'OMXH');
 
-INSERT INTO Osake (OsakeNimi, OsakeTiedot) VALUES (HPQ, 1), (AAPL, 1);
+INSERT INTO Osake (OsakeNimi, OsakeTiedot) VALUES ('HPQ', 1), ('AAPL', 1);
 
 INSERT INTO Tapahtuma (TapahtumaLkm, TapahtumaHinta, TapahtumaSalkku, TapahtumaOsake) VALUES(100, 10, 1, 1),(100, 10, 2, 1);
 
