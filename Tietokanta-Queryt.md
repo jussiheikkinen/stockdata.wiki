@@ -108,7 +108,7 @@ INSERT INTO Tiedot (TiedotValuutta, TiedotMarkkina) VALUES (USD, NASDAQ), (EUR, 
 
 INSERT INTO Osake (OsakeNimi, OsakeTiedot) VALUES (HPQ, 1), (AAPL, 1);
 
-INSERT INTO Tapahtuma (TapahtumaLkm, TapahtumaHinta, TapahtumaSalkku, TapahtumaOsake) VALUES();
+INSERT INTO Tapahtuma (TapahtumaLkm, TapahtumaHinta, TapahtumaSalkku, TapahtumaOsake) VALUES(100, 10, 1, 1),(100, 10, 2, 1);
 
 
 ### Salkkuraportti
