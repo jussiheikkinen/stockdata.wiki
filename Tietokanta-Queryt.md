@@ -123,3 +123,7 @@ SELECT (Tapahtuma.TapahtumaLkm * Tapahtuma.TapahtumaHinta) AS Arvo, Osake.OsakeN
 INNER JOIN Tiedot ON Osake.OsakeTiedot = Tiedot.TiedotId
 INNER JOIN Salkku ON Salkku.SalkkuId = TapahtumaSalkku
 INNER JOIN Kayttaja On KayttajaId = SalkkuKayttaja WHERE KayttajaNimi = ?;
+
+### Tietojen Päivitys<br>
+UPDATE Tapahtuma INNER JOIN Salkku ON Salkku.SalkkuId = TapahtumaSalkku
+INNER JOIN Kayttaja On KayttajaId = SalkkuKayttaja SET Tapahtuma.TapahtumaLkm = 100 WHERE KayttajaNimi = 'asd' AND TapahtumaOsake = 7;
