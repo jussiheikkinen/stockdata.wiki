@@ -37,3 +37,11 @@ olennaiset luokat (class) ja niiden vastuut<br>
 (responsibilities)<br>
 • Tunnista luokkien olennaiset attribuutit (attributes) ja<br>
 luokkien väliset asiayhteydet (associations)<br>
+
+
+
+
+
+päivitys ei toimi
+UPDATE Tapahtuma SET TapahtumaLkm = 100 WHERE TapahtumaOsake = 1 AND TapahtumaSalkku = (SELECT Tapahtuma.TapahtumaOsake FROM Tapahtuma INNER JOIN Salkku ON Salkku.SalkkuId = TapahtumaSalkku
+INNER JOIN Kayttaja On KayttajaId = SalkkuKayttaja WHERE KayttajaNimi = 'asd')
