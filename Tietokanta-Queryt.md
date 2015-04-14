@@ -129,4 +129,8 @@ UPDATE Tapahtuma INNER JOIN Salkku ON Salkku.SalkkuId = TapahtumaSalkku
 INNER JOIN Kayttaja On KayttajaId = SalkkuKayttaja SET Tapahtuma.TapahtumaLkm = 100 WHERE KayttajaNimi = 'asd' AND TapahtumaOsake = 7;
 
 ### Käyttäjän poisto
-DELETE FROM Kayttaja WHERE KayttajaTunnus = :id
+DELETE FROM Kayttaja WHERE KayttajaTunnus = 'tunnus';
+
+### Poista tapahtuma
+DELETE Tapahtuma.* FROM Tapahtuma INNER JOIN Salkku ON Salkku.SalkkuId = TapahtumaSalkku
+INNER JOIN Kayttaja On KayttajaId = SalkkuKayttaja WHERE KayttajaNimi = 'nimi' AND TapahtumaOsake = 1 );
