@@ -133,4 +133,4 @@ DELETE FROM Kayttaja WHERE KayttajaTunnus = 'tunnus';
 
 ### Poista tapahtuma
 DELETE Tapahtuma.* FROM Tapahtuma INNER JOIN Salkku ON Salkku.SalkkuId = TapahtumaSalkku
-INNER JOIN Kayttaja On KayttajaId = SalkkuKayttaja WHERE KayttajaNimi = 'nimi' AND TapahtumaOsake = 1 );
+INNER JOIN Kayttaja On KayttajaId = SalkkuKayttaja WHERE KayttajaNimi = 'nimi' AND TapahtumaOsake = 1 ;
