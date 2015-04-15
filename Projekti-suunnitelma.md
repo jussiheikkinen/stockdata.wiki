@@ -11,7 +11,7 @@ Hahmotelma löytyy allaolevasta linkistä<br>
 ![usecase](http://88.114.143.213/stocks/Kuvat/usecase.png)
 
 4. ### Käsitemallit UML
-![](http://88.114.143.213/stocks/Kuvat/k%C3%A4sitemalli.png)
+![](http://88.114.143.213/stocks/Kuvat/kasitemalli.png)
 
 5. ### Luokkamallit UML
 ![](http://88.114.143.213/stocks/Kuvat/luokkakaavio.png)
