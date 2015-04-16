@@ -89,7 +89,7 @@ CREATE TABLE IF NOT EXISTS `H4214_1`.`Tapahtuma` (
   CONSTRAINT `fk_Tapahtuma_Osake1`
     FOREIGN KEY (`TapahtumaOsake`)
     REFERENCES `H4214_1`.`Osake` (`OsakeId`)
-    ON DELETE CASCADE
+    ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = InnoDB;
 
