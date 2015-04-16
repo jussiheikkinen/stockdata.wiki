@@ -84,7 +84,7 @@ CREATE TABLE IF NOT EXISTS `H4214_1`.`Tapahtuma` (
   CONSTRAINT `fk_Tapahtuma_Salkku1`
     FOREIGN KEY (`TapahtumaSalkku`)
     REFERENCES `H4214_1`.`Salkku` (`SalkkuId`)
-    ON DELETE NO ACTION
+    ON DELETE CASCADE
     ON UPDATE NO ACTION,
   CONSTRAINT `fk_Tapahtuma_Osake1`
     FOREIGN KEY (`TapahtumaOsake`)
