@@ -14,3 +14,9 @@ Tärkeimpiä funktioita on lisäys, tulostus ja poisto funktiot, joille yleensä
 Sovelluksen rakenteesta lisää ohjelmistosuunnittelun materiaalissa: [Ohjelmistosuunnittelu](Ohjelmistosuunnittelu) <br><br>
 
 ### Ajankäyttö
+Aloitin sovelluksen tekemisen jo ennen kuin tiesin sen olevan kurssin harjoitustyö, ja sovelluksen tekemiseen kului paljon aikaa kun yritin opiskella asioita itse, ja lopulta tein monia osia uudelleen kun opin paremman tavan. En pitänyt tunneista kirjanpitoa, mutta kaikkineen koko kevään aikana sovelluksen tekemiseen on kulunut vähintäänkin yli 100+ tuntia.
+
+### Itsearvio
+Olen tyytyväinen lopputulokseen ja työpanokseni oli paljon suurempi kuin mitä kurssilla vaadittiin. Lopputuotoksessa parantamisen varaa olisi siinä että ohjelman osat voisivat olla selkeissä paketeissa joista voisi sitten kasata mieleisensä ohjelman. Nyt koodi saattaa näyttää sekavalta ulkopuolisen katsoessa. Antaisin silti itselleni arvosanan 5 koska käytän työssäni lähes kaikkea kurssilla opittua + paljon muualta opittuja asioita.
+
+  
