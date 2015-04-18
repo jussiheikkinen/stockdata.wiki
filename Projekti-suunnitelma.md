@@ -22,9 +22,9 @@ Käyttäjä roolit: uusi käyttäjä, käyttäjä.<br>
 -Ohjelma poistaa osakkeen näkymästä<br>
 -Käyttäjä kirjautuu ulos<br>
 **Vaihtoehtoiset tapahtumat:**<br>
--Käyttäjä tarkastelee osakkeen kurssihkehitystä, ohjelma tulostaa kehityksen<br>
+-Käyttäjä tarkastelee osakkeen kurssikehitystä, ohjelma tulostaa kehityksen<br>
 -Käyttäjä poistaa käyttäjän, ohjelma poistaa käyttäjän ja kirjautuu ulos<br>
--Käyttäjä haluaa nähdä salkkuraportin ja k.likkaa view painiketta, ohjelma tulostaa raportointinäkymän<br>
+-Käyttäjä haluaa nähdä salkkuraportin ja klikkaa view painiketta, ohjelma tulostaa raportointinäkymän<br>
 4. ### Käsitemallit UML
 ![](http://88.114.143.213/stockdata/Kuvat/käsitemalli.png)
 
