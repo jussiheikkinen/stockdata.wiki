@@ -43,12 +43,10 @@ Käyttäjä roolit: uusi käyttäjä, käyttäjä.<br>
 ![](http://88.114.143.213/stockdata/Kuvat/luokkamalli.png)
 
 6. ### Sekvenssikaavio olioiden vuorovaikutuksesta
-
+![](http://88.114.143.213/stockdata/Kuvat/sekvenssiolio.png)
+Teorissa oliot vouorovaikuttavat vastaavasti, mutta ohjelmassani osakkeet lisätään kantaan tarkistuksien, jälkeen ja olioita ei luoda, kuin poistaessa tai luodessa käyttäjiä sekä, "Stocks" sivun kurssinseuranta taulua luodessa, sekä aina kun "User" sivu avataan luodaan Salkku olio ja tehdään sen vaatimat temput ja tulostukset.<br><br>
 Tietokannasta
 ![](http://88.114.143.213/stockdata/Kuvat/sekvenssikanta.png)
-
-Teorissa oliot vouorovaikuttavat vastaavasti, mutta ohjelmassani osakkeet lisätään kantaan tarkistuksien, jälkeen ja olioita ei luoda, kuin poistaessa tai luodessa käyttäjiä sekä, "Stocks" sivun kurssinseuranta taulua luodessa, sekä aina kun "User" sivu avataan luodaan Salkku olio ja tehdään sen vaatimat temput ja tulostukset.
-
 7. ### Työnjako, vastuut, tuntimäärät
 Toteutan harjoitustyön itse eli koodaan sovelluksen, suunnittelen ja toteutan tietokannan, sekä suunnittelen ja teen suunnitelmat.<br>
 **** Suunnittelu<br>
