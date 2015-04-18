@@ -3,7 +3,7 @@ Tarvitaan tuote jolla voi pitää kirjaa omista arvo omistuksista. Tuote ei ole 
 <br>
 
 2. ### Hahmotelma (mock)
-Hahmotelma ohjelmasta<br>
+Hahmotelma ohjelmasta. Tavoitteena oli että käyttäjä pystyy lisäilemään mieleisiään arvopapereita salkkuuun ja myydä/ poistaa niitä myöhemmin.<br>
 ![](http://88.114.143.213/stockdata/Kuvat/mock.png)
 ![](http://88.114.143.213/stockdata/Kuvat/mock1.png)
 <br>
