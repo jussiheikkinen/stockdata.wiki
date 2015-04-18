@@ -1,5 +1,5 @@
 Welcome to the stockdata wiki!<br>
-### [Projektisuunnitelma](Projekti suunnitelma)
+### [Ohjelmistosuunnittelu](Projekti suunnitelma)
 **********************************************
 ### [Tietokannan Vaatimusmäärittely](Tietokanta Vaatimusmäärittely)
 ### [Tietokanta suunnitelma](Tietokanta suunnitelma) 
