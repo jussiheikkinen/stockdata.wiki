@@ -20,6 +20,7 @@ Hahmotelma ohjelmasta. Tavoitteena oli että käyttäjä pystyy lisäilemään m
 -Käyttäjä voi tulostaa salkkuraportin.<br>
 -Käyttäjä voi ostaa kotimaisia osakkeita.<br>
 -Käyttäjä voi ostaa myydä osakkeita.<br>
+<br><br>
 **Käyttötapauskuvaus:**<br>
 Käyttäjä roolit: uusi käyttäjä, käyttäjä.<br>
 -Uusi käyttäjä tekee käyttäjän.<br>
