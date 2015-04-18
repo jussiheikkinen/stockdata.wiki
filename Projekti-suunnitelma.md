@@ -3,8 +3,9 @@ Tarvitaan tuote jolla voi pitää kirjaa omista arvo omistuksista. Tuote ei ole 
 <br>
 
 2. ### Hahmotelma (mock)
-Hahmotelma löytyy allaolevasta linkistä<br>
-[Mockup](http://88.114.143.213/stocks/Kuvat/Mockup.pdf)
+Hahmotelma ohjelmasta<br>
+![](http://88.114.143.213/stockdata/Kuvat/mock.png)
+![](http://88.114.143.213/stockdata/Kuvat/mock1.png)
 <br>
 
 3. ### Käyttötapaus kaavio (Use Cases)
