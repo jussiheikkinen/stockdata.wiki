@@ -48,8 +48,8 @@ Käyttäjä roolit: uusi käyttäjä, käyttäjä.<br>
 Teorissa oliot vouorovaikuttavat vastaavasti, mutta ohjelmassani osakkeet lisätään kantaan tarkistuksien, jälkeen ja olioita ei luoda, kuin poistaessa tai luodessa käyttäjiä sekä, "Stocks" sivun kurssinseuranta taulua luodessa, sekä aina kun "User" sivu avataan luodaan Salkku olio ja tehdään sen vaatimat temput ja tulostukset.<br><br>
 Tietokannasta
 ![](http://88.114.143.213/stockdata/Kuvat/sekvenssikanta.png)
-7. ### Työnjako, vastuut, tuntimäärät
 
+7. ### Työnjako, vastuut, tuntimäärät
 Toteutan harjoitustyön itse eli koodaan sovelluksen, suunnittelen ja toteutan tietokannan, sekä suunnittelen ja teen suunnitelmat.<br>
 **Suunnittelu**<br>
 Arvioitu ajankäyttö ~ 20 tuntia<br>
@@ -65,12 +65,11 @@ Toteunut ~25h<br>
 **Ohjelmointi**<br>
 ~Arvioutu ajankäyttö 50h<br>
 ~Toteutunut <100h 
-
 <br>
+
 8. ### E&R -kaavio tietokannasta
-
 ![](http://88.114.143.213/stockdata/Kuvat/tietokanta.png)
-9. ### Kokonaisarkkitehtuurin kuvaus vapaamuotoisesti  (ckage diagram tai deployment diagram
 
- UML:ssä)esim. tasomalli, pa
+9. ### Kokonaisarkkitehtuurin kuvaus
+![](http://88.114.143.213/stockdata/Kuvat/tasomalli.png)
 
