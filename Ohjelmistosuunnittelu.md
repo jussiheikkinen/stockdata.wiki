@@ -64,7 +64,7 @@ Toteunut ~25h<br>
 <br>
 **Ohjelmointi**<br>
 ~Arvioutu ajankäyttö 50h<br>
-~Toteutunut \< 100h 
+~Toteutunut \> 100h 
 <br>
 
 8. ### E&R -kaavio tietokannasta
