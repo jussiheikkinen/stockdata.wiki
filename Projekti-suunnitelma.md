@@ -49,11 +49,11 @@ Tietokannasta
 ![](http://88.114.143.213/stockdata/Kuvat/sekvenssikanta.png)
 7. ### Työnjako, vastuut, tuntimäärät
 Toteutan harjoitustyön itse eli koodaan sovelluksen, suunnittelen ja toteutan tietokannan, sekä suunnittelen ja teen suunnitelmat.<br>
-**** Suunnittelu<br>
+**Suunnittelu**<br>
 Arvioitu ajankäyttö ~ 20 tuntia<br>
 Toteutunut ~15<br>
 <br>
-**** Tietokanta<br>
+**Tietokanta**<br>
 ~Omatoiminen opiskelu SQL Toolkit (Tommi Lahtonen. 2002) ~2h<br>
 ~Testikannan sunnittelu luominen ja testaus sekä php implementaatio ~8h<br>
 ~Lopullinen kanta ja näkymät yms 15h<br>
