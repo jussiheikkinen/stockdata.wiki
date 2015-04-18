@@ -2,7 +2,7 @@ Welcome to the stockdata wiki!<br>
 ### [Ohjelmistosuunnittelu](Ohjelmistosuunnittelu)
 **********************************************
 ### [Tietokannan Vaatimusmäärittely](Tietokanta Vaatimusmäärittely)
-### [Tietokanta suunnitelma](Tietokanta suunnitelma) 
+### [Tietokannan käsitteet](Tietokannan käsitteet) 
 ### [Tietokanta Queryt](Tietokanta Queryt)
 ### [Tietokanta Yhteenveto](Tietokanta Yhteenveto)
 ************************************************
