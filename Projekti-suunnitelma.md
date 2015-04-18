@@ -21,17 +21,19 @@ Hahmotelma löytyy allaolevasta linkistä<br>
 7. ### Työnjako, vastuut, tuntimäärät
 Toteutan harjoitustyön itse eli koodaan sovelluksen, suunnittelen ja toteutan tietokannan, sekä suunnittelen ja teen suunnitelmat.<br>
 **** Suunnittelu<br>
-~Ohjelmistosuunnittelun opiskelu PHP & SQL teoriasta käytäntöön(Kauko Kolehmainen. 2006. s.319-) ~5h<br>
-~Ohjelmiston suunnittelu ja kaavioiden luonti ~6h<br>
-~Dokumentointi ~2h<br>
+Arvioitu ajankäyttö ~ 20 tuntia<br>
+Toteutunut ~15<br>
 <br>
 **** Tietokanta<br>
 ~Omatoiminen opiskelu SQL Toolkit (Tommi Lahtonen. 2002) ~2h<br>
 ~Testikannan sunnittelu luominen ja testaus sekä php implementaatio ~8h<br>
-~
+Arvioitu ajankäyttö ~25h<br>
+Toteunut ~25h<br>
 <br>
 ****Ohjelmointi<br>
-~koodaus tähän mennessä -25.2.2015   ~40h
+~Arvioutu ajankäyttö 50h<br>
+~Toteutunut <100h 
+
 <br>
 8. ### E&R -kaavio tietokannasta
 
