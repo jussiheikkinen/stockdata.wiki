@@ -27,6 +27,7 @@ Toteutunut ~15<br>
 **** Tietokanta<br>
 ~Omatoiminen opiskelu SQL Toolkit (Tommi Lahtonen. 2002) ~2h<br>
 ~Testikannan sunnittelu luominen ja testaus sekä php implementaatio ~8h<br>
+~Lopullinen knata ja näkymät yms 15h<br>
 Arvioitu ajankäyttö ~25h<br>
 Toteunut ~25h<br>
 <br>
