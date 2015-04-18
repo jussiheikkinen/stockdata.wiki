@@ -60,7 +60,7 @@ Toteutunut ~15<br>
 Arvioitu ajankäyttö ~25h<br>
 Toteunut ~25h<br>
 <br>
-****Ohjelmointi<br>
+**Ohjelmointi**<br>
 ~Arvioutu ajankäyttö 50h<br>
 ~Toteutunut <100h 
 
