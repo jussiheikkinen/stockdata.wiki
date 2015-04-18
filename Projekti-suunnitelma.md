@@ -10,7 +10,7 @@ Hahmotelma ohjelmasta. Tavoitteena oli että käyttäjä pystyy lisäilemään m
 
 3. ### Käyttötapaus kaavio (Use Cases)
 ![usecase](http://88.114.143.213/stockdata/Kuvat/usecase.png)
-Käyttötapauskuvaus:<br>
+**Käyttötapauskuvaus:**<br>
 Käyttäjä roolit Uusi käyttäjä, Käyttäjä.<br>
 -Uusi käyttäjä tekee käyttäjän<br>
 -Ohjelma tulostaa käyttäjätietokaavakkeen ja syöttää: etunimen, sukunimen, nimimerkin sekä salasanan.<br>
@@ -20,7 +20,7 @@ Käyttäjä roolit Uusi käyttäjä, Käyttäjä.<br>
 -Käyttäjä myy osakkeen<br>
 -Ohjelma poistaa osakkeen näkymästä<br>
 -Käyttäjä kirjautuu ulos<br>
-Vaihtoehtoiset tapahtumat:<br>
+**Vaihtoehtoiset tapahtumat:**<br>
 -Käyttäjä tarkastelee osakkeen kurssihkehitystä, ohjelma tulostaa kehityksen<br>
 -Käyttäjä poistaa käyttäjän, ohjelma poistaa käyttäjän ja kirjautuu ulos<br>
 -Käyttäjä haluaa nähdä salkkuraportin ja k.likkaa view painiketta, ohjelma tulostaa raportointinäkymän<br>
