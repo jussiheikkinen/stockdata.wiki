@@ -11,9 +11,10 @@ Hahmotelma ohjelmasta. Tavoitteena oli että käyttäjä pystyy lisäilemään m
 3. ### Käyttötapaus kaavio (Use Cases)
 ![usecase](http://88.114.143.213/stockdata/Kuvat/usecase.png)
 **Käyttötapauskuvaus:**<br>
-Käyttäjä roolit Uusi käyttäjä, Käyttäjä.<br>
+Käyttäjä roolit: uusi käyttäjä, käyttäjä.<br>
 -Uusi käyttäjä tekee käyttäjän<br>
--Ohjelma tulostaa käyttäjätietokaavakkeen ja syöttää: etunimen, sukunimen, nimimerkin sekä salasanan.<br>
+-Ohjelma tulostaa käyttäjätietokaavakkeen<br>
+-Uusi käyttäjä syöttää: etunimen, sukunimen, nimimerkin sekä salasanan.<br>
 -Käyttäjä kirjautuu sisään<br>
 -Käyttäjä lisää osakkeen salkkuun<br>
 -Ohjelma lisää osakkeen näkymään<br>
