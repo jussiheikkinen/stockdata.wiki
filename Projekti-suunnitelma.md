@@ -48,6 +48,7 @@ Teorissa oliot vouorovaikuttavat vastaavasti, mutta ohjelmassani osakkeet lisät
 Tietokannasta
 ![](http://88.114.143.213/stockdata/Kuvat/sekvenssikanta.png)
 7. ### Työnjako, vastuut, tuntimäärät
+
 Toteutan harjoitustyön itse eli koodaan sovelluksen, suunnittelen ja toteutan tietokannan, sekä suunnittelen ja teen suunnitelmat.<br>
 **Suunnittelu**<br>
 Arvioitu ajankäyttö ~ 20 tuntia<br>
@@ -66,6 +67,9 @@ Toteunut ~25h<br>
 
 <br>
 8. ### E&R -kaavio tietokannasta
+
 ![](http://88.114.143.213/stockdata/Kuvat/tietokanta.png)
-9. ### Kokonaisarkkitehtuurin kuvaus vapaamuotoisesti  (ckage diagram tai deployment diagram UML:ssä)esim. tasomalli, pa
+9. ### Kokonaisarkkitehtuurin kuvaus vapaamuotoisesti  (ckage diagram tai deployment diagram
+
+ UML:ssä)esim. tasomalli, pa
 
