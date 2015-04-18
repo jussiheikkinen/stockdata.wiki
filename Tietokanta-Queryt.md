@@ -118,7 +118,7 @@ INNER JOIN Tiedot ON Osake.OsakeTiedot = Tiedot.TiedotId
 INNER JOIN Salkku ON Salkku.SalkkuId = TapahtumaSalkku
 INNER JOIN Kayttaja On KayttajaId = SalkkuKayttaja WHERE KayttajaNimi = 'kayttaja';
 
-###Salkun tuotto (ei vielä ihan oikein)
+###Salkun tuotto 
 SELECT (Tapahtuma.TapahtumaLkm * Tapahtuma.TapahtumaHinta) AS Arvo, Osake.OsakeNimi FROM Tapahtuma INNER JOIN Osake ON Tapahtuma.TapahtumaOsake = Osake.OsakeID
 INNER JOIN Tiedot ON Osake.OsakeTiedot = Tiedot.TiedotId
 INNER JOIN Salkku ON Salkku.SalkkuId = TapahtumaSalkku
