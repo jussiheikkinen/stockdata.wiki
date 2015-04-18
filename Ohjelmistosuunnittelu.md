@@ -1,3 +1,4 @@
+## Projektisuunnitelma
 1. ### Yleiskuvaus ongelmasta
 Tarvitaan tuote jolla voi pitää kirjaa omista arvo omistuksista. Tuote ei ole riippuvainen pankkien toiminnasta, eikä sen käyttö vaadi tietämystä, tai osaamista markkinoilla liikkuvista arvopapereista. Tätä työkalua voi hyödyntää leikkimielisesti ja tutustua sijoittamiseen ilman oikeaa riskiä, tai toisaalta tätä voi käyttää jo kokenut sijoittaja joka haluaa seurata salkun kehitystä tarvitsematta kirjautua pankin arvo-osuustilille.
 <br>
@@ -36,6 +37,7 @@ Käyttäjä roolit: uusi käyttäjä, käyttäjä.<br>
 -Käyttäjä tarkastelee osakkeen kurssikehitystä, ohjelma tulostaa kehityksen.<br>
 -Käyttäjä poistaa käyttäjän, ohjelma poistaa käyttäjän ja kirjautuu ulos.<br>
 -Käyttäjä haluaa nähdä salkkuraportin ja klikkaa view painiketta, ohjelma tulostaa raportointinäkymän.<br>
+ 
 4. ### Käsitemallit UML
 ![](http://88.114.143.213/stockdata/Kuvat/käsitemalli.png)
 
