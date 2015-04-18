@@ -10,21 +10,31 @@ Hahmotelma ohjelmasta. Tavoitteena oli että käyttäjä pystyy lisäilemään m
 
 3. ### Käyttötapaus kaavio (Use Cases)
 ![usecase](http://88.114.143.213/stockdata/Kuvat/usecase.png)
+**Muutamia käyttötapauksia:**<br>
+-Uusi käyttäjä voi tehdä käyttäjän.<br>
+-Käyttäjä voi kirjautua sisään.<br>
+-Käyttäjä voi ostaa ulkomaisia osakkeita.<br>
+-Käyttäjä voi myydä ulkomaisia osakkeita.<br>
+-Anonyymi voi seura osakkeiden kurssikehitystä.<br>
+-Käyttäjä voi seurata osakkeiden kurssikehitystä.<br>
+-Käyttäjä voi tulostaa salkkuraportin.<br>
+-Käyttäjä voi ostaa kotimaisia osakkeita.<br>
+-Käyttäjä voi ostaa myydä osakkeita.<br>
 **Käyttötapauskuvaus:**<br>
 Käyttäjä roolit: uusi käyttäjä, käyttäjä.<br>
--Uusi käyttäjä tekee käyttäjän<br>
--Ohjelma tulostaa käyttäjätietokaavakkeen<br>
+-Uusi käyttäjä tekee käyttäjän.<br>
+-Ohjelma tulostaa käyttäjätietokaavakkeen.<br>
 -Uusi käyttäjä syöttää: etunimen, sukunimen, nimimerkin sekä salasanan.<br>
--Käyttäjä kirjautuu sisään<br>
--Käyttäjä lisää osakkeen salkkuun<br>
--Ohjelma lisää osakkeen näkymään<br>
--Käyttäjä myy osakkeen<br>
--Ohjelma poistaa osakkeen näkymästä<br>
--Käyttäjä kirjautuu ulos<br>
+-Käyttäjä kirjautuu sisään.<br>
+-Käyttäjä lisää osakkeen salkkuun.<br>
+-Ohjelma lisää osakkeen näkymään.<br>
+-Käyttäjä myy osakkeen.<br>
+-Ohjelma poistaa osakkeen näkymästä.<br>
+-Käyttäjä kirjautuu ulos.<br>
 **Vaihtoehtoiset tapahtumat:**<br>
--Käyttäjä tarkastelee osakkeen kurssikehitystä, ohjelma tulostaa kehityksen<br>
--Käyttäjä poistaa käyttäjän, ohjelma poistaa käyttäjän ja kirjautuu ulos<br>
--Käyttäjä haluaa nähdä salkkuraportin ja klikkaa view painiketta, ohjelma tulostaa raportointinäkymän<br>
+-Käyttäjä tarkastelee osakkeen kurssikehitystä, ohjelma tulostaa kehityksen.<br>
+-Käyttäjä poistaa käyttäjän, ohjelma poistaa käyttäjän ja kirjautuu ulos.<br>
+-Käyttäjä haluaa nähdä salkkuraportin ja klikkaa view painiketta, ohjelma tulostaa raportointinäkymän.<br>
 4. ### Käsitemallit UML
 ![](http://88.114.143.213/stockdata/Kuvat/käsitemalli.png)
 
