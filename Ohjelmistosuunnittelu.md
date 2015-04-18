@@ -53,7 +53,7 @@ Tietokannasta
 Toteutan harjoitustyön itse eli koodaan sovelluksen, suunnittelen ja toteutan tietokannan, sekä suunnittelen ja teen suunnitelmat.<br>
 **Suunnittelu**<br>
 Arvioitu ajankäyttö ~ 20 tuntia<br>
-Toteutunut ~15<br>
+Toteutunut ~20<br>
 <br>
 **Tietokanta**<br>
 ~Omatoiminen opiskelu SQL Toolkit (Tommi Lahtonen. 2002) ~2h<br>
