@@ -67,4 +67,5 @@ Toteunut ~25h<br>
 <br>
 8. ### E&R -kaavio tietokannasta
 ![](http://88.114.143.213/stockdata/Kuvat/tietokanta.png)
-9. ### Kokonaisarkkitehtuurin kuvaus vapaamuotoisesti  (esim. tasomalli, package diagram tai deployment diagram UML:ssä)
+9. ### Kokonaisarkkitehtuurin kuvaus vapaamuotoisesti  (ckage diagram tai deployment diagram UML:ssä)esim. tasomalli, pa
+
