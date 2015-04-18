@@ -44,6 +44,9 @@ Käyttäjä roolit: uusi käyttäjä, käyttäjä.<br>
 
 6. ### Sekvenssikaavio olioiden vuorovaikutuksesta
 
+Tietokannasta
+![](http://88.114.143.213/stockdata/Kuvat/sekvenssikanta.png)
+
 7. ### Työnjako, vastuut, tuntimäärät
 Toteutan harjoitustyön itse eli koodaan sovelluksen, suunnittelen ja toteutan tietokannan, sekä suunnittelen ja teen suunnitelmat.<br>
 **** Suunnittelu<br>
