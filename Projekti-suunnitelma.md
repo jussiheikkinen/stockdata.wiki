@@ -12,7 +12,7 @@ Hahmotelma löytyy allaolevasta linkistä<br>
 
 4. ### Käsitemallit UML
 ![](http://88.114.143.213/stockdata/Kuvat/kasitemalli.png)
-[Linkki](http://88.114.143.213/stockdata/Kuvat/kasitemalli.png)
+
 5. ### Luokkamallit UML
 ![](http://88.114.143.213/stockdata/Kuvat/luokkamalli.png)
 
