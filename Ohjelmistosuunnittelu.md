@@ -1,4 +1,3 @@
-## Projektisuunnitelma
 1. ### Yleiskuvaus ongelmasta
 Tarvitaan tuote jolla voi pitää kirjaa omista arvo omistuksista. Tuote ei ole riippuvainen pankkien toiminnasta, eikä sen käyttö vaadi tietämystä, tai osaamista markkinoilla liikkuvista arvopapereista. Tätä työkalua voi hyödyntää leikkimielisesti ja tutustua sijoittamiseen ilman oikeaa riskiä, tai toisaalta tätä voi käyttää jo kokenut sijoittaja joka haluaa seurata salkun kehitystä tarvitsematta kirjautua pankin arvo-osuustilille.
 <br>
