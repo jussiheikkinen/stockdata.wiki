@@ -14,7 +14,7 @@ Hahmotelma löytyy allaolevasta linkistä<br>
 ![](http://88.114.143.213/stockdata/Kuvat/kasitemalli.png)
 [Linkki](http://88.114.143.213/stockdata/Kuvat/kasitemalli.png)
 5. ### Luokkamallit UML
-![](http://88.114.143.213/stocks/Kuvat/luokkakaavio.png)
+![](http://88.114.143.213/stocks/Kuvat/luokkamalli.png)
 
 6. ### Sekvenssikaavio olioiden vuorovaikutuksesta
 
