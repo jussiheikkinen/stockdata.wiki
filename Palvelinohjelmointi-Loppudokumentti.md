@@ -2,13 +2,13 @@
 Tekijä Jussi Heikkinen H4214             pvm: 18.4.2015<br>
 
 **Tärkeimmät funktiot ja tiedostot ovat:**<br>
-feed.php jossa on datan parsiminen nodnet sivustolta sekä kotimaisten osakkeiden ostaminen.<br>
-newstock.php jossa on uusien osakkeiden osto sekä myyntifuntiot.<br>
-User.php joka on user sivun näkymä ja jossa on käytetty olioita eniten.<br>
-Salkku.class.php jossa on salkun tulostus.<br>
-functions.php jossa haetaan dataa Yahoo apista mm.salkkuun lisättäviin osakkeisiin sekä tuoton laskemiseen.<br>
-index.php jossa on kurssikäppyrä ja muuta.<br>
-historia.php jossa haetaan käppyrään data.<br>
+-feed.php jossa on datan parsiminen nodnet sivustolta sekä kotimaisten osakkeiden ostaminen.<br>
+-newstock.php jossa on uusien osakkeiden osto sekä myyntifuntiot.<br>
+-User.php joka on user sivun näkymä ja jossa on käytetty olioita eniten.<br>
+-Salkku.class.php jossa on salkun tulostus.<br>
+-functions.php jossa haetaan dataa Yahoo apista mm.salkkuun lisättäviin osakkeisiin sekä tuoton    laskemiseen.<br>
+-index.php jossa on kurssikäppyrä ja muuta.<br>
+-historia.php jossa haetaan käppyrään data.<br>
  
 
 
