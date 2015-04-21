@@ -1,6 +1,17 @@
 **Tämä on iim50300 Palvelinohjelmointi kurssin harjoitustyön loppuraportti**<br>
 Tekijä Jussi Heikkinen H4214             pvm: 18.4.2015<br>
 
+**Tärkeimmät funktiot ja tiedostot ovat:**<br>
+feed.php jossa on datan parsiminen nodnet sivustolta sekä kotimaisten osakkeiden ostaminen.<br>
+newstock.php jossa on uusien osakkeiden osto sekä myyntifuntiot.<br>
+User.php joka on user sivun näkymä ja jossa on käytetty olioita eniten.<br>
+Salkku.class.php jossa on salkun tulostus.<br>
+functions.php jossa haetaan dataa Yahoo apista mm.salkkuun lisättäviin osakkeisiin sekä tuoton laskemiseen.<br>
+index.php jossa on kurssikäppyrä ja muuta.<br>
+historia.php jossa haetaan käppyrään data.<br>
+ 
+
+
 ### Tehtävän Kuvaus
 Tehtävän oli suunnitella ja toteuttaa harjoitustyö käyttäen PHP ohjelmointikieltä. Tarkoituksena oli tehdä työ 2-3 hengen ryhmässä, mutta tehtävän sai tehdä myös itse. Minä päätin tehdä työn itse koska aihe jota työni käsittelee on muutenkin itseäni kiinnostava.
 
